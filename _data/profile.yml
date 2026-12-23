@@ -3,16 +3,10 @@ ja:
   name: 林 秀樹
   bio: 奈良先端科学技術大学院大学（NAIST）数理情報学研究室 博士後期課程
   home: /
+  home_label: 自己紹介
   links_label: リンク
   theme_label: 明るい表示と暗い表示を切り替える
   menu_label: メニュー
-  menu:
-    - title: 代表研究
-      url: /#research
-    - title: 研究・開発経験
-      url: /#experience
-    - title: 研究ノート
-      url: /qstmf.html
   other:
     title: English
     lang: en
@@ -21,14 +15,10 @@ en:
   name: Hideki Hayashi
   bio: PhD student at Nara Institute of Science and Technology (NAIST), Japan
   home: /en.html
+  home_label: About
   links_label: Links
   theme_label: Toggle color theme
   menu_label: Menu
-  menu:
-    - title: Selected research
-      url: /en.html#research
-    - title: Experience
-      url: /en.html#experience
   other:
     title: 日本語
     lang: ja

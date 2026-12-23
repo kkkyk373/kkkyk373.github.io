@@ -7,3 +7,7 @@
 .author__urls-wrapper .btn { white-space: nowrap; }
 /* At the end of the page instead of always on screen. */
 .page__footer { position: absolute; }
+.page__content li { margin-bottom: 0.6em; }
+.page__content dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.4em 1.5em; margin: 0; }
+.page__content :is(dt, dd) { margin: 0; font-size: 1em; }
+.page__content dt { font-weight: normal; opacity: 0.7; }
