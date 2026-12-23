@@ -1,0 +1,44 @@
+# Name, affiliation, menu and links shown around the text, for each language.
+ja:
+  name: 林 秀樹
+  bio: 奈良先端科学技術大学院大学（NAIST）数理情報学研究室 博士後期課程
+  home: /
+  links_label: リンク
+  theme_label: 明るい表示と暗い表示を切り替える
+  menu_label: メニュー
+  menu:
+    - title: 代表研究
+      url: /#research
+    - title: 研究・開発経験
+      url: /#experience
+    - title: 研究ノート
+      url: /qstmf.html
+  other:
+    title: English
+    lang: en
+    url: /en.html
+en:
+  name: Hideki Hayashi
+  bio: PhD student at Nara Institute of Science and Technology (NAIST), Japan
+  home: /en.html
+  links_label: Links
+  theme_label: Toggle color theme
+  menu_label: Menu
+  menu:
+    - title: Selected research
+      url: /en.html#research
+    - title: Experience
+      url: /en.html#experience
+  other:
+    title: 日本語
+    lang: ja
+    url: /
+
+avatar: /images/profile.png
+links:
+  - title: GitHub
+    icon: fab fa-fw fa-github
+    url: https://github.com/kkkyk373
+  - title: LinkedIn
+    icon: fab fa-fw fa-linkedin
+    url: https://www.linkedin.com/in/hideki-hayashi-8696702b6/

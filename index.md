@@ -3,15 +3,9 @@ layout: default
 title: 林 秀樹 · Hideki Hayashi
 ---
 
-# 林 秀樹 · Hideki Hayashi
-
-奈良先端科学技術大学院大学（NAIST）数理情報学研究室 博士後期課程
-
-[English](en.md)　·　[研究ノート](qstmf.md)　·　[GitHub](https://github.com/kkkyk373)　·　[LinkedIn](https://www.linkedin.com/in/hideki-hayashi-8696702b6/)
-
 **自転車が一台もないとき、何人が借りに来たのか。** シェアサイクルの貸出履歴には、借りられずに帰った人の記録が残りません。私は、こうしたデータの欠け方を手がかりに、都市の移動需要を推定する研究をしています。関心があるのは、車両をどこに何台置くかという判断に、推定結果をどう役立てるかです。
 
-## 代表研究
+## 代表研究 {#research}
 
 ### 貸出時刻から見えない需要を推定する
 
@@ -41,7 +35,7 @@ title: 林 秀樹 · Hideki Hayashi
 [拡張LDAモデルによる動的起終点分布推定](https://doi.org/10.11517/pjsai.JSAI2025.0_1F3OS40a02)  
 林 秀樹、梶 洋隆、池田 和司 · 第39回人工知能学会全国大会 · 2025年5月
 
-## 研究・開発経験
+## 研究・開発経験 {#experience}
 
 - 京都大学 リサーチアシスタント
 - 企業インターン

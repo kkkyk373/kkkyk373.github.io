@@ -4,15 +4,9 @@ title: Hideki Hayashi
 lang: en
 ---
 
-# Hideki Hayashi
-
-PhD student at Nara Institute of Science and Technology (NAIST), Japan
-
-[日本語](index.md) · [GitHub](https://github.com/kkkyk373) · [LinkedIn](https://www.linkedin.com/in/hideki-hayashi-8696702b6/)
-
 I study how to estimate travel demand when the data we collect depend on the service we provide. A bike station with no bikes records no rentals, even if dozens of people walk away. I use statistical models and machine learning to study what we can infer from these incomplete records and how those estimates could inform fleet allocation.
 
-## Selected research
+## Selected research {#research}
 
 ### Estimating demand when bikes run out
 
@@ -41,7 +35,7 @@ We extended latent Dirichlet allocation to model departure times, origins and de
 [Dynamic Origin-Destination Distribution Estimation with Extended LDA Model](https://doi.org/10.11517/pjsai.JSAI2025.0_1F3OS40a02)  
 Hideki Hayashi, Hirotaka Kaji and Kazushi Ikeda · JSAI 2025 · May 2025
 
-## Experience
+## Experience {#experience}
 
 - Research Assistant, Kyoto University
 - Intern, private company
