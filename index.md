@@ -41,4 +41,6 @@ title: 林 秀樹 · Hideki Hayashi
 - **自然言語処理**　企業の長期インターンで、実験資料やスライドから技術報告書を生成する試作システムの開発に参加しました。Pythonで情報抽出から大規模言語モデルによる文章生成までの処理を実装しました。
 - **研究支援**　2026年4月、奈良先端科学技術大学院大学の博士学生向けフェローシップ [NAIST Granite Program](https://naist-granite.jp/) に採択されました。
 
+**プログラミング言語**　Python、C、C++、Java、TypeScript、Go
+
 研究では主に Python を使い、PyTorch・NumPy で統計モデルを実装しています。予測手法の比較には scikit-learn、移動履歴や地理データの処理には pandas・GeoPandas を用いています。
