@@ -7,9 +7,12 @@ title: 林 秀樹 · Hideki Hayashi
 
 ## 業績
 
+1. Hideki Hayashi, Kazushi Ikeda. Recovering Latent Demand Under Inventory Constraints in Shared Mobility: Survival Likelihood and Low-Rank Imputation. 32nd ITS World Congress, Gangneung, Korea、査読あり、2026年10月.
 1. 林 秀樹、池田 和司. [QSTMF: 局所定常ポアソン過程と低ランク構造を仮定した生存時間解析に基づく打ち切り需要予測](https://doi.org/10.11517/pjsai.JSAI2026.0_1YinB17). 第40回人工知能学会全国大会（JSAI 2026）、ポスターセッション、2026年6月.
-2. 林 秀樹、梶 洋隆、池田 和司. [最適輸送によるグラフ転移を用いたモビリティ需要予測](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202602217326348288). 第38回自律分散システム・シンポジウム、2026年2月.
-3. 林 秀樹、梶 洋隆、池田 和司. [拡張LDAモデルによる動的起終点分布推定](https://doi.org/10.11517/pjsai.JSAI2025.0_1F3OS40a02). 第39回人工知能学会全国大会（JSAI 2025）、オーガナイズドセッション OS-40、2025年5月.
+1. 林 秀樹、梶 洋隆、池田 和司. [最適輸送によるグラフ転移を用いたモビリティ需要予測](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202602217326348288). 第38回自律分散システム・シンポジウム、2026年2月.
+1. 林 秀樹、梶 洋隆、池田 和司. 転移学習を用いた交通需要予測におけるソースグラフ選択戦略. 第33回インテリジェント・システム・シンポジウム（FAN 2025）、口頭発表、2025年9月.
+1. 林 秀樹、梶 洋隆、池田 和司. 交通マネジメント支援を目的としたAI需要予測のデータ活用. 第20回日本モビリティ・マネジメント会議（JCOMM）、ポスター発表、2025年9月.
+1. 林 秀樹、梶 洋隆、池田 和司. [拡張LDAモデルによる動的起終点分布推定](https://doi.org/10.11517/pjsai.JSAI2025.0_1F3OS40a02). 第39回人工知能学会全国大会（JSAI 2025）、オーガナイズドセッション OS-40、2025年5月.
 
 ## 受賞・採択
 
