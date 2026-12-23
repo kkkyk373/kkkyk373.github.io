@@ -1,3 +1,6 @@
 title: 林 秀樹 · Hideki Hayashi
 description: 奈良先端科学技術大学院大学で、シェアサイクルの潜在需要推定と都市の移動データ分析を研究しています。
 lang: ja
+
+exclude:
+  - LICENSE-academicpages

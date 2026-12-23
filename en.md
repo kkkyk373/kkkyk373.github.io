@@ -1,33 +1,16 @@
 ---
-layout: profile
+layout: default
 title: Hideki Hayashi
 lang: en
 ---
-
-<header class="profile" markdown="1">
-
-# Hideki **Hayashi**
-
-PhD student at Nara Institute of Science and Technology (NAIST), Japan
-
-- [GitHub](https://github.com/kkkyk373)
-- [LinkedIn](https://www.linkedin.com/in/hideki-hayashi-8696702b6/)
-
-</header>
-<main markdown="1">
 
 I study how to estimate travel demand when the data we collect depend on the service we provide. A bike station with no bikes records no rentals, even if dozens of people walk away. I use statistical models and machine learning to study what we can infer from these incomplete records and how those estimates could inform fleet allocation.
 
 ## Selected research {#research}
 
-<article class="study" markdown="1">
-
-![](assets/img/stockout.svg)
-
 ### Estimating demand when bikes run out
 
 **[JSAI 2026 全国大会優秀賞](https://www.ai-gakkai.or.jp/about/award/jsai_award-conf/) · Poster session**
-{: .award}
 
 Suppose two stations each rented out their last three bikes in an hour. One ran out after five minutes, the other after 59. Rental counts alone hide how long demand went unobserved.
 
@@ -37,13 +20,6 @@ In a simulation with 30 stations and 148 time slots, QSTMF reconstructed demand 
 
 [QSTMF: Censored Demand Prediction via Survival Analysis with Locally Stationary Poisson Arrivals and Low-Rank Structure](https://doi.org/10.11517/pjsai.JSAI2026.0_1YinB17)  
 Hideki Hayashi and Kazushi Ikeda · JSAI 2026 · June 2026
-{: .source}
-
-</article>
-
-<article class="study" markdown="1">
-
-![](assets/img/region-transfer.svg)
 
 ### Transferring mobility models between regions
 
@@ -51,13 +27,6 @@ Which regions provide useful training data for predicting commuting flows in a n
 
 [Mobility Demand Prediction by Graph Transfer through Optimal Transport](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202602217326348288)  
 Hideki Hayashi, Hirotaka Kaji and Kazushi Ikeda · 第38回自律分散システム・シンポジウム · February 2026
-{: .source}
-
-</article>
-
-<article class="study" markdown="1">
-
-![](assets/img/origin-destination.svg)
 
 ### How trip origins and destinations change throughout the day
 
@@ -65,21 +34,11 @@ We extended latent Dirichlet allocation to model departure times, origins and de
 
 [Dynamic Origin-Destination Distribution Estimation with Extended LDA Model](https://doi.org/10.11517/pjsai.JSAI2025.0_1F3OS40a02)  
 Hideki Hayashi, Hirotaka Kaji and Kazushi Ikeda · JSAI 2025 · May 2025
-{: .source}
-
-</article>
 
 ## Experience {#experience}
 
-Kyoto University
-: Research assistant, May 2023 – March 2026. I generated, processed and analyzed large-scale mobility data.
-
-AI engineering internship
-: I built a Python pipeline that extracts information from experimental materials and slides and uses a language model to draft technical reports.
-
-[NAIST Granite Program](https://naist-granite.jp/)
-: Selected for doctoral research support in April 2026.
+- **Kyoto University** · Research assistant, May 2023 – March 2026. I generated, processed and analyzed large-scale mobility data.
+- **AI engineering internship** · I built a Python pipeline that extracts information from experimental materials and slides and uses a language model to draft technical reports.
+- **[NAIST Granite Program](https://naist-granite.jp/)** · Selected for doctoral research support in April 2026.
 
 I use PyTorch and NumPy for statistical modeling, scikit-learn for predictive baselines, and pandas and GeoPandas for mobility data analysis.
-
-</main>

@@ -1,51 +1,43 @@
 {%- assign lang = page.lang | default: site.lang -%}
+{%- assign me = site.data.profile[lang] -%}
 <!doctype html>
 <html lang="{{ lang }}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-{% seo %}
-{% if page.layout == 'profile' -%}
-<link rel="alternate" hreflang="ja" href="{{ '/' | absolute_url }}">
-<link rel="alternate" hreflang="en" href="{{ '/en.html' | absolute_url }}">
-{% endif -%}
-<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&amp;family=Roboto:wght@300;400;500;700&amp;display=swap">
-<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
-</head>
-<body>
-<div class="navbar">
-<nav aria-label="{% if lang == 'en' %}Site{% else %}サイト{% endif %}">
-{%- if lang == 'en' %}
-<a href="#research">Research</a>
-<a href="#experience">Experience</a>
-{%- else %}
-{%- assign home = '/' | relative_url %}
-<a href="{% unless page.layout == 'profile' %}{{ home }}{% endunless %}#research">研究</a>
-<a href="{% unless page.layout == 'profile' %}{{ home }}{% endunless %}#experience">経験</a>
-<a href="{{ '/qstmf.html' | relative_url }}"{% if page.name == 'qstmf.md' %} aria-current="page"{% endif %}>研究ノート</a>
-{%- endif %}
-<span class="languages">
-<a href="{{ '/' | relative_url }}" lang="ja" hreflang="ja"{% if lang != 'en' %} aria-current="true"{% endif %}>日本語</a>
-<a href="{{ '/en.html' | relative_url }}" lang="en" hreflang="en"{% if lang == 'en' %} aria-current="true"{% endif %}>English</a>
-</span>
-<button type="button" id="theme" aria-label="{% if lang == 'en' %}Switch between light and dark{% else %}明るい表示と暗い表示を切り替える{% endif %}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
-</nav>
-</div>
-{% if page.layout == 'profile' %}<div class="page">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% seo %}
+    {%- if page.url == me.home %}
+    <link rel="alternate" hreflang="ja" href="{{ '/' | absolute_url }}">
+    <link rel="alternate" hreflang="en" href="{{ '/en.html' | absolute_url }}">
+    {%- endif %}
+    <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/academicpages.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/fontawesome.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  </head>
+  <body>
+    {% include masthead.html %}
+    <div id="main" role="main">
+      {% include author-profile.html %}
+      <article class="page">
+        <div class="page__inner-wrap">
+          {%- if page.url == me.home %}
+          <h1 class="sr-only">{{ page.title }}</h1>
+          {%- endif %}
+          <section class="page__content">
 {{ content }}
-</div>{% else %}<main class="note">
-{{ content }}
-</main>{% endif %}
-<script>
-document.getElementById('theme').addEventListener('click', () => {
-  const root = document.documentElement;
-  const current = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  root.dataset.theme = current === 'dark' ? 'light' : 'dark';
-  try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
-});
-</script>
-</body>
+          </section>
+        </div>
+      </article>
+    </div>
+    <div class="page__footer">
+      <footer>
+        <div class="page__footer-copyright">
+          &copy; {{ site.time | date: '%Y' }} {{ me.name }}, Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.
+        </div>
+      </footer>
+    </div>
+    <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+  </body>
 </html>
