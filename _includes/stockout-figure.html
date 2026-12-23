@@ -1,0 +1,34 @@
+<figure class="stockout">
+<div class="station">
+<div class="station-label"><p class="station-name">{{ include.c_name }}</p><p class="station-times">{{ include.c_times }}</p></div>
+<div class="chart">
+<span class="stock" style="left:0;width:1.667%;height:100%"></span>
+<span class="stock" style="left:1.667%;width:3.333%;height:66.6%"></span>
+<span class="stock" style="left:5%;width:3.333%;height:33.3%"></span>
+<span class="unobserved" style="left:8.333%"></span>
+<span class="rental" style="left:1.667%"></span>
+<span class="rental" style="left:5%"></span>
+<span class="rental" style="left:8.333%"></span>
+<p class="chart-note">{{ include.c_note }}</p>
+</div>
+</div>
+<div class="station">
+<div class="station-label"><p class="station-name">{{ include.d_name }}</p><p class="station-times">{{ include.d_times }}</p><p class="station-note">{{ include.d_note }}</p></div>
+<div class="chart">
+<span class="stock" style="left:0;width:33.333%;height:100%"></span>
+<span class="stock" style="left:33.333%;width:36.667%;height:66.6%"></span>
+<span class="stock" style="left:70%;width:28.333%;height:33.3%"></span>
+<span class="unobserved" style="left:98.333%"></span>
+<span class="rental" style="left:33.333%"></span>
+<span class="rental" style="left:70%"></span>
+<span class="rental" style="left:98.333%"></span>
+</div>
+<div class="axis"><span>8:00</span><span>9:00</span></div>
+</div>
+<figcaption>
+<span class="key"><span class="swatch swatch-stock" aria-hidden="true"></span>{{ include.key_stock }}</span>
+<span class="key"><span class="swatch swatch-rental" aria-hidden="true"></span>{{ include.key_rental }}</span>
+<span class="key"><span class="swatch swatch-unobserved" aria-hidden="true"></span>{{ include.key_unobserved }}</span>
+<span class="caption">{{ include.caption }}</span>
+</figcaption>
+</figure>
