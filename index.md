@@ -19,7 +19,7 @@ title: 林 秀樹 · Hideki Hayashi
 ## 雇用経験
 
 - 京都大学 リサーチアシスタント
-- 企業インターン
+- [株式会社MinD in a Device](https://mindinadevice.com/) インターン、2026年1月〜
 
 ## 使用技術
 
