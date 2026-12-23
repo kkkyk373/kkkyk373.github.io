@@ -1,0 +1,9 @@
+/* Additions to Academic Pages. */
+:lang(ja) body { line-height: 1.8; }
+:lang(ja) :is(h1, h2, h3) { line-height: 1.5; text-wrap: balance; word-break: auto-phrase; }
+.page__content :is(h1, h2, h3) { scroll-margin-block-start: 90px; }
+.page__content > h1 { margin-top: 0.5em; }
+:lang(ja) .author__bio { word-break: auto-phrase; }
+.author__urls-wrapper .btn { white-space: nowrap; }
+/* At the end of the page instead of always on screen. */
+.page__footer { position: absolute; }

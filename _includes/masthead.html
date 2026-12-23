@@ -1,0 +1,26 @@
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist{% if page.url == me.home %} selected{% endif %}">
+            <a href="{{ me.home | relative_url }}">{{ me.name }}</a>
+          </li>
+          {%- for link in me.menu %}
+          <li class="masthead__menu-item{% if page.url == link.url %} selected{% endif %}">
+            <a href="{{ link.url | relative_url }}">{{ link.title }}</a>
+          </li>
+          {%- endfor %}
+          <li class="masthead__menu-item persist tail">
+            <a href="{{ me.other.url | relative_url }}" lang="{{ me.other.lang }}" hreflang="{{ me.other.lang }}">{{ me.other.title }}</a>
+          </li>
+          <li id="theme-toggle" class="masthead__menu-item persist">
+            <button type="button" aria-label="{{ me.theme_label }}"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true"></i></button>
+          </li>
+        </ul>
+        <button class="greedy-nav__toggle" type="button" aria-label="{{ me.menu_label }}"><span class="navicon"></span></button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,19 @@
+<div class="sidebar sticky">
+  <div itemscope itemtype="http://schema.org/Person">
+    <div class="author__avatar">
+      <img src="{{ site.data.profile.avatar | relative_url }}" class="author__avatar" alt="{{ me.name }}">
+    </div>
+    <div class="author__content">
+      <h3 class="author__name">{{ me.name }}</h3>
+      <p class="author__bio">{{ me.bio }}</p>
+    </div>
+    <div class="author__urls-wrapper">
+      <button class="btn btn--inverse" type="button">{{ me.links_label }}</button>
+      <ul class="author__urls social-icons">
+        {%- for link in site.data.profile.links %}
+        <li><a href="{{ link.url }}"><i class="{{ link.icon }} icon-pad-right" aria-hidden="true"></i>{{ link.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+</div>
