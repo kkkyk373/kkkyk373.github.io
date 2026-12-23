@@ -41,4 +41,6 @@ Hideki Hayashi, Hirotaka Kaji and Kazushi Ikeda · JSAI 2025 · May 2025
 - **AI engineering internship** · I built a Python pipeline that extracts information from experimental materials and slides and uses a language model to draft technical reports.
 - **[NAIST Granite Program](https://naist-granite.jp/)** · Selected for doctoral research support in April 2026.
 
+**Programming languages** · Python, C, C++, Java, TypeScript, Go
+
 I use PyTorch and NumPy for statistical modeling, scikit-learn for predictive baselines, and pandas and GeoPandas for mobility data analysis.
