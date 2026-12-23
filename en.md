@@ -21,7 +21,7 @@ I am a PhD student in the Mathematical Informatics Laboratory at Nara Institute 
 ## Employment
 
 - Research Assistant, Kyoto University
-- Intern, private company
+- Intern, [MinD in a Device Co., Ltd.](https://mindinadevice.com/), January 2026 – present
 
 ## Tools
 
