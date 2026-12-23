@@ -10,6 +10,7 @@ I am a PhD student in the Mathematical Informatics Laboratory at Nara Institute 
 ## Publications
 
 1. Hideki Hayashi and Kazushi Ikeda. Recovering Latent Demand Under Inventory Constraints in Shared Mobility: Survival Likelihood and Low-Rank Imputation. 32nd ITS World Congress, Gangneung, Korea, peer-reviewed, October 2026.
+1. Hideki Hayashi (presenter). <span lang="ja">シェアサイクルにおける供給不足地点の把握に向けた潜在的な需要推定</span> (Estimating latent demand to identify undersupplied locations in bike sharing). 21st Japanese Conference on Mobility Management (JCOMM), poster, September 2026.
 1. Hideki Hayashi and Kazushi Ikeda. [QSTMF: Censored Demand Prediction via Survival Analysis with Locally Stationary Poisson Arrivals and Low-Rank Structure](https://doi.org/10.11517/pjsai.JSAI2026.0_1YinB17). 40th Annual Conference of the Japanese Society for Artificial Intelligence (JSAI 2026), Poster Session, June 2026.
 1. Hideki Hayashi, Hirotaka Kaji and Kazushi Ikeda. [Mobility Demand Prediction by Graph Transfer through Optimal Transport](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202602217326348288). <span lang="ja">第38回自律分散システム・シンポジウム</span>, February 2026.
 1. Hideki Hayashi, Hirotaka Kaji and Kazushi Ikeda. <span lang="ja">転移学習を用いた交通需要予測におけるソースグラフ選択戦略</span> (Source graph selection strategies for traffic demand prediction using transfer learning). 33rd Symposium on Fuzzy, Artificial Intelligence, Neural Networks and Computational Intelligence (FAN 2025), oral presentation, September 2025.
