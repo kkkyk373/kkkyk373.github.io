@@ -6,6 +6,8 @@ lang: en
 
 I study how to estimate travel demand when the data we collect depend on the service we provide. A bike station with no bikes records no rentals, even if dozens of people walk away. I use statistical models and machine learning to study what we can infer from these incomplete records and how those estimates could inform fleet allocation.
 
+**Research areas** · Demand modeling and optimization, graph machine learning, statistics, applied statistics, transportation
+
 ## Selected research {#research}
 
 ### Estimating demand when bikes run out
@@ -43,4 +45,4 @@ Hideki Hayashi, Hirotaka Kaji and Kazushi Ikeda · JSAI 2025 · May 2025
 
 **Programming languages** · Python, C, C++, Java, TypeScript, Go
 
-I use PyTorch and NumPy for statistical modeling, scikit-learn for predictive baselines, and pandas and GeoPandas for mobility data analysis.
+I use PyTorch, GPyTorch and NumPy for statistical modeling, scikit-learn for predictive baselines, and pandas and GeoPandas for mobility data analysis.
