@@ -41,4 +41,6 @@ Hideki Hayashi, Hirotaka Kaji and Kazushi Ikeda · JSAI 2025 · May 2025
 - Intern, private company
 - **[NAIST Granite Program](https://naist-granite.jp/)** · Selected for doctoral research support in April 2026.
 
+**Programming languages** · Python, C, C++, Java, TypeScript, Go
+
 I use PyTorch and NumPy for statistical modeling, scikit-learn for predictive baselines, and pandas and GeoPandas for mobility data analysis.
